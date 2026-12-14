@@ -2,6 +2,16 @@
 
 Cut and move files in Finder with a stack you can see and drag from Droppy’s notch.
 
+## File Shuttle in Droppy
+
+**Files waiting to move**
+
+![File Shuttle’s collapsed stack in the Droppy notch, with three demo files and the source folder](docs/screenshots/file-shuttle-notch-stack.png)
+
+**Expanded file list**
+
+![File Shuttle’s expanded stack, showing the three demo files and their Finder icons](docs/screenshots/file-shuttle-expanded-list.png)
+
 ## Cut and paste in Finder
 
 1. Select files in Finder and press **⌘X**. The notch opens and the files fly into it as a stack with a count. It stays open until you paste, drag the stack out or close it.
