@@ -1,0 +1,42 @@
+{
+  "id": "toolbelt",
+  "name": "File Shuttle",
+  "version": "2.2.0",
+  "summary": "Cut, paste, and move Finder files from the notch",
+  "description": "Press ⌘X on a Finder selection to send the files into the notch as a stack. Press ⌘V in another Finder folder to move them there, or drag the stack out of the shelf.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.27.0"
+  },
+  "minAppVersion": "15.3.0",
+  "capabilities": [
+    "accessibility",
+    "clipboard-read",
+    "shelf-read",
+    "shelf-write"
+  ],
+  "surfaces": [
+    "shelf-widget",
+    "live-activity",
+    "settings-pane"
+  ],
+  "icon": "FileShuttle.icon",
+  "creator": {
+    "name": "Luka Birac",
+    "kind": "community",
+    "avatar": "Creator.png"
+  },
+  "source": {
+    "repository": "https://github.com/lukabirac/file-shuttle-droplet",
+    "license": "MIT"
+  },
+  "screenshots": [],
+  "keywords": [
+    "cut",
+    "paste",
+    "move",
+    "finder",
+    "files"
+  ]
+}
